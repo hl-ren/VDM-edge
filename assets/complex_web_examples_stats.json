@@ -1,0 +1,50 @@
+{
+  "workbench_tools": {
+    "ms": 61.06409999999984,
+    "vdm_edge_density": 0.04080246913580247,
+    "baseline_edge_density": 0.012849794238683128,
+    "components": 62.0,
+    "top_quality": 0.8358977754174929,
+    "mean_persistence_on_edges": 0.8902336527147419,
+    "baseline_mean_response": 0.46886423019833495,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Workbench_and_tools_(Unsplash).jpg",
+    "license_note": "Wikimedia Commons, CC0",
+    "used_source": "downloaded"
+  },
+  "times_square_street": {
+    "ms": 58.58129999999995,
+    "vdm_edge_density": 0.08760504201680672,
+    "baseline_edge_density": 0.02384453781512605,
+    "components": 157.0,
+    "top_quality": 0.7131815839087656,
+    "mean_persistence_on_edges": 0.7810196287414513,
+    "baseline_mean_response": 0.48327342543357654,
+    "source_page": "https://commons.wikimedia.org/wiki/File:(Times_Square_street_scene)_(LOC).jpg",
+    "license_note": "Library of Congress, no known restrictions",
+    "used_source": "downloaded"
+  },
+  "mars_rocks": {
+    "ms": 68.77240000000006,
+    "vdm_edge_density": 0.07940329218106996,
+    "baseline_edge_density": 0.013518518518518518,
+    "components": 299.0,
+    "top_quality": 0.8356560030557616,
+    "mean_persistence_on_edges": 0.8350608966053382,
+    "baseline_mean_response": 0.39097339188478336,
+    "source_page": "https://science.nasa.gov/photojournal/wind-polished-rocks/",
+    "license_note": "NASA/JPL/Cornell image",
+    "used_source": "downloaded"
+  },
+  "hand_texture": {
+    "ms": 57.15670000000017,
+    "vdm_edge_density": 0.05119212962962963,
+    "baseline_edge_density": 0.011307870370370371,
+    "components": 80.0,
+    "top_quality": 0.8326694736480181,
+    "mean_persistence_on_edges": 0.8415856507649409,
+    "baseline_mean_response": 0.428854404420345,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hand-351277.jpg",
+    "license_note": "Wikimedia Commons, CC0",
+    "used_source": "downloaded"
+  }
+}
