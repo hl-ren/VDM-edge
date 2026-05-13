@@ -461,6 +461,21 @@ class UtilityTests(unittest.TestCase):
         self.assertEqual(len(primitives), 4)
         self.assertTrue(all(p.kind == "line" for p in primitives))
 
+    def test_trapezoid_with_tiny_tick_is_simplified(self):
+        points = np.array(
+            [
+                [12, 10], [28, 10], [30, 7], [32, 10], [44, 10],
+                [36, 30], [20, 30], [12, 10],
+            ],
+            dtype=float,
+        )
+        shape = fit_closed_shape(points)
+        self.assertIsNotNone(shape)
+        assert shape is not None
+        self.assertEqual(shape.kind, "trapezoid")
+        primitives = fit_polyline_primitives(points)
+        self.assertEqual(len(primitives), 4)
+
     def test_short_feature_pruning_merges_long_lines(self):
         points = np.array(
             [

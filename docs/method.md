@@ -145,6 +145,23 @@ This makes the vectorizer more curvature-aware: smooth circular and elliptical
 arcs are preserved as conic-like primitives, while high-curvature corners are
 kept as explicit line junctions instead of being rounded away by splines.
 
+The vectorizer also applies a scale prior inspired by manual drawing:
+
+```text
+tiny segments / notches below scale
+  -> prune or absorb into the dominant long primitive
+long nearly collinear pieces
+  -> merge into one line
+constant curvature
+  -> prefer circular arc
+changing curvature
+  -> prefer quadratic or cubic Bezier
+```
+
+This is important because hand-made diagrams are rarely random. Small features
+below the drawing scale are often accidental noise, while sustained turning is
+usually intentional curve geometry.
+
 Primitive vectorization is allowed to be slower than realtime overlay because
 it is typically an offline conversion task. It is useful for SVG cleanup,
 icon/logo reconstruction, sketch-to-vector workflows, and CAD-like first-pass

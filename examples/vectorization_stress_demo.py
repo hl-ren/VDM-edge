@@ -128,6 +128,7 @@ def main() -> None:
         split_error=2.3,
         polygon_error=1.6,
         ellipse_error=2.1,
+        simplify_polygon_tolerance=5.0,
     )
     fig, axes = plt.subplots(len(CASES), 2, figsize=(9.5, 2.25 * len(CASES)), constrained_layout=True)
     stats = {}

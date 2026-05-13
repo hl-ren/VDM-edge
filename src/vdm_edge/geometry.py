@@ -30,9 +30,9 @@ class PrimitiveFitConfig:
     corner_angle_deg: float = 28.0
     circle_error: float = 1.6
     ellipse_error: float = 2.0
-    polygon_error: float = 1.8
+    polygon_error: float = 2.2
     closed_tolerance: float = 3.0
-    simplify_polygon_tolerance: float = 2.4
+    simplify_polygon_tolerance: float = 5.0
     min_primitive_length: float = 5.0
     merge_collinear_angle_deg: float = 10.0
     arc_split_error: float = 2.2

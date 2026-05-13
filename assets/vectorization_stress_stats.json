@@ -1,0 +1,61 @@
+{
+  "tiny notch on long line": {
+    "input_points": 5,
+    "primitive_count": 1,
+    "primitive_kinds": [
+      "line"
+    ],
+    "shape": null
+  },
+  "two arc splice": {
+    "input_points": 106,
+    "primitive_count": 2,
+    "primitive_kinds": [
+      "arc",
+      "arc"
+    ],
+    "shape": null
+  },
+  "free curve": {
+    "input_points": 120,
+    "primitive_count": 1,
+    "primitive_kinds": [
+      "cubic"
+    ],
+    "shape": null
+  },
+  "noisy ellipse": {
+    "input_points": 160,
+    "primitive_count": 1,
+    "primitive_kinds": [
+      "ellipse"
+    ],
+    "shape": "ellipse"
+  },
+  "trapezoid with ticks": {
+    "input_points": 148,
+    "primitive_count": 4,
+    "primitive_kinds": [
+      "line",
+      "line",
+      "line",
+      "line"
+    ],
+    "shape": "trapezoid"
+  },
+  "rounded rectangle": {
+    "input_points": 197,
+    "primitive_count": 8,
+    "primitive_kinds": [
+      "line",
+      "arc",
+      "line",
+      "arc",
+      "line",
+      "arc",
+      "line",
+      "cubic"
+    ],
+    "shape": null
+  }
+}

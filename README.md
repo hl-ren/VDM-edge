@@ -410,6 +410,14 @@ Generate shape-aware primitive fitting examples:
 python examples/shape_vectorization_demo.py
 ```
 
+Generate vectorization stress cases for small-feature pruning and curve fitting:
+
+```bash
+python examples/vectorization_stress_demo.py
+```
+
+![vectorization stress demo](assets/vectorization_stress_demo.png)
+
 Generate a VDM contour registration demo:
 
 ```bash
